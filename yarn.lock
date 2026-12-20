@@ -5011,9 +5011,9 @@ combined-stream@^1.0.6, combined-stream@~1.0.5, combined-stream@~1.0.6:
     delayed-stream "~1.0.0"
 
 command-exists@^1.2.2:
-  version "1.2.8"
-  resolved "https://registry.yarnpkg.com/command-exists/-/command-exists-1.2.8.tgz#715acefdd1223b9c9b37110a149c6392c2852291"
-  integrity sha512-PM54PkseWbiiD/mMsbvW351/u+dafwTJ0ye2qB60G1aGQP9j3xK2gmMDc+R34L3nDtx4qMCitXT75mkbkGJDLw==
+  version "1.2.10"
+  resolved "https://registry.yarnpkg.com/command-exists/-/command-exists-1.2.10.tgz#e982f5ca72aa64918c02fd4ce1e5717be01d34dc"
+  integrity sha512-qPRJhebRvgRYPX/XKYl+s0Em7+uu6uoXC9t/FALyVpfKuuIOi+bQp2Pb4mm0rZEWSUAMTqwjun5pFHVObG7qKA==
 
 commander@2, commander@^2.15.1, commander@^2.18.0, commander@^2.19.0:
   version "2.19.0"
